@@ -1,6 +1,6 @@
 # Linux
 
-## 1. Instal tools
+## 1. Install tools
 > To complete this task, you need to install the necessary software. 
 > Each chapter shows the steps of installing components, links to sites with additional information, and author's comments.
 
