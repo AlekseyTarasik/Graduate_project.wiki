@@ -148,11 +148,17 @@ You can read more information about this on the following pages:
 - [How To Set Up Ansible Inventories]
 - [What is the Ansible Inventory File?]
 
+##### Cheking the work of ntp servers:
+```ch
+  $ chronyc sources
+  $ chronyc tracking
+```
+
 ###### About requirements.txt
 In the file requirements.txt, there is a list of all installed packages. This file is required to transfer the installed packages to another Linux environment.
 - [Website about requirements.txt]
 
-**Thank you for watching
+**Thank you for watching**
 
    [More about VirtualBox]: https://www.virtualbox.org/
    [More about VirtualBox by Wiki]: https://en.wikipedia.org/wiki/VirtualBox
