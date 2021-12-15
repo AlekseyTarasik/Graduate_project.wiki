@@ -79,30 +79,7 @@ Good article about installing virtualenv:
 - [How to create python 3 virtual environment]
 - [How to set up python virtual environment]
 
-#### 1.5 Install Ansible
-After you install virtualenv, you can create a “virtual environment” to host your local copy of Ansible.
-```ch
-    $ virtualenv myansible
-```
-To use this new location, you must activate it.
-```ch
-    $ source myansible/bin/activate
-```
-You should see the prompt change to include the virtualenv name. For example:
-```ch
-    $ (myansible) $
-```
-Now that the virtualenv is active, all future Python commands (such as pip) will install modules into the virtualenv.
-Let’s install Ansible to make it possible to use the modules. First, make sure you installed Ansible.
-```ch
-    (myansible) $ pip install ansible
-```
-You should be able to verify that you are running Ansible by using the --version argument to the ansible command, for example:
-```ch
-    (myansible) $ ansible --version
-```
-Good article about installing ansible:
-- [Install Ansible by using virtualenv]
+The Ansible installation will be installed in the Create/Setting Virtualenv section.
 
     
 
@@ -118,4 +95,3 @@ Good article about installing ansible:
    [Installation]: https://virtualenv.pypa.io/en/latest/installation.html
    [How to create python 3 virtual environment]: https://linoxide.com/how-to-create-python-virtual-environment-on-ubuntu-20-04/
    [How to set up python virtual environment]: https://itnext.io/how-to-set-up-python-virtual-environment-on-ubuntu-20-04-a2c7a192938d
-   [Install Ansible by using virtualenv]: https://clouddocs.f5.com/products/orchestration/ansible/devel/usage/virtualenv.html
