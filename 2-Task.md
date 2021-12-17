@@ -27,6 +27,13 @@ end
 
 After creating 2 VMs. I start install software apps.
 
+
+https://www-vagrantup-com.translate.goog/docs/networking/public_network?_x_tr_sl=en&_x_tr_tl=ru&_x_tr_hl=ru
+
+
+
+
+
 ## Installing Jango:
 
 
