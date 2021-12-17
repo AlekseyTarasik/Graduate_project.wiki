@@ -29,8 +29,9 @@ After creating 2 VMs. I start install software apps.
 
 
 https://www-vagrantup-com.translate.goog/docs/networking/public_network?_x_tr_sl=en&_x_tr_tl=ru&_x_tr_hl=ru
-
-
+### Which interface should the network bridge to?
+https://stackoverflow.com/questions/33193799/creating-vagrant-public-network-on-windows-pc
+https://www.vagrantup.com/docs/networking/public_network
 
 
 
