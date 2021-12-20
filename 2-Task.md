@@ -36,10 +36,14 @@ https://www.vagrantup.com/docs/networking/public_network
 
 
 ## Installing Jango:
+для начала создаём среду для разработки
+https://www.digitalocean.com/community/tutorials/how-to-install-python-3-and-set-up-a-programming-environment-on-an-ubuntu-16-04-server
+после этого устанавливаем джанго и запускаем сервер
+лучший сайт для установки и настройки - https://www.osradar.com/install-django-on-debian-10/
+
+
 
 https://www.8host.com/blog/ustanovka-django-v-ubuntu-i-debian/
-
-https://www.osradar.com/install-django-on-debian-10/
 
 https://www.digitalocean.com/community/tutorials/how-to-install-django-and-set-up-a-development-environment-on-ubuntu-16-04
 
