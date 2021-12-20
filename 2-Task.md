@@ -38,6 +38,7 @@ https://www.vagrantup.com/docs/networking/public_network
 ## Installing Jango:
 
 https://www.8host.com/blog/ustanovka-django-v-ubuntu-i-debian/
+
 https://www.osradar.com/install-django-on-debian-10/
 
 
