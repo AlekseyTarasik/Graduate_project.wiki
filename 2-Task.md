@@ -60,4 +60,16 @@ https://info-comp.ru/install-postgresql-12-on-debian
 https://losst.ru/kak-uznat-ip-adres-linux
 
 ### Mistakes
+1) install psycopg2
 https://yandex.by/search/?text=Command+%22python+setup.py+egg_info%22+failed+with+error+code+1+in+%2Ftmp%2Fpip-install-8g3w1u88%2Fpsycopg2%2F&rdrnd=30893&lr=157&redircnt=1640075818.1
+
+useful lines:
+A) System Install
+$ sudo python3 -m pip install -U pip
+$ sudo python3 -m pip install -U setuptools
+
+B) Virtual Env / Pipenv
+# Within the venv
+$ pip3 install -U pip
+$ pip3 install -U setuptools
+$ pip3 install jupyterlab
