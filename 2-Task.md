@@ -58,3 +58,6 @@ https://info-comp.ru/install-postgresql-12-on-debian
 
 ### Others useful links:
 https://losst.ru/kak-uznat-ip-adres-linux
+
+### Mistakes
+https://yandex.by/search/?text=Command+%22python+setup.py+egg_info%22+failed+with+error+code+1+in+%2Ftmp%2Fpip-install-8g3w1u88%2Fpsycopg2%2F&rdrnd=30893&lr=157&redircnt=1640075818.1
