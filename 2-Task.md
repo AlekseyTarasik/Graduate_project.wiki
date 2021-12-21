@@ -70,8 +70,7 @@ sudo python3 -m pip install -U pip
 sudo python3 -m pip install -U setuptools
 ```
 
-B) Virtual Env / Pipenv
-# Within the venv
+B) Virtual Env / Pipenv (Within the venv)
 ```
 pip3 install -U pip
 pip3 install -U setuptools
