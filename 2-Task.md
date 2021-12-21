@@ -77,4 +77,7 @@ pip3 install -U setuptools
 pip3 install jupyterlab
 ```
 
+
+
+sudo apt install python3-psycopg2
 .
