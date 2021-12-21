@@ -77,6 +77,7 @@ pip3 install -U setuptools
 pip3 install jupyterlab
 ```
 
+2) https://rtfm.co.ua/linux-setlocale-lc_all-cannot-change-locale-en_us-utf8-i-kirilica/
 
 
 sudo apt install python3-psycopg2
