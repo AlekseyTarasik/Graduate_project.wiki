@@ -52,7 +52,10 @@ https://www.digitalocean.com/community/tutorials/how-to-install-python-3-and-set
 
 ## Installing PostgreSQL:
 https://www.djbook.ru/examples/77/
+
 https://info-comp.ru/install-postgresql-12-on-debian
+
+https://www.digitalocean.com/community/tutorials/how-to-install-postgresql-on-ubuntu-20-04-quickstart-ru
 
 
 
