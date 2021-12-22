@@ -85,3 +85,11 @@ pip3 install jupyterlab
 
 sudo apt install python3-psycopg2
 .
+
+https://www.postgresql.org/docs/current/ssl-tcp.html
+
+https://postgrespro.ru/docs/postgresql/10/ssl-tcp
+
+https://www.digitalocean.com/community/questions/how-to-connect-managed-database-postgres-with-ssl-mode-varify-full-in-django-app
+
+https://wiki.enchtex.info/tools/console/scp
