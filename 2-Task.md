@@ -61,6 +61,8 @@ https://www.postgresql.org/download/linux/ubuntu/
 
 https://www.postgresql.org/docs/current/ssl-tcp.html
 
+https://wiki.enchtex.info/tools/console/scp
+
 
 ### Others useful links:
 https://losst.ru/kak-uznat-ip-adres-linux
