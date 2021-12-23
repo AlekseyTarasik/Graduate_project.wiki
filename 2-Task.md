@@ -57,6 +57,9 @@ https://info-comp.ru/install-postgresql-12-on-debian
 
 https://www.digitalocean.com/community/tutorials/how-to-install-postgresql-on-ubuntu-20-04-quickstart-ru
 
+https://www.postgresql.org/download/linux/ubuntu/
+
+https://www.postgresql.org/docs/current/ssl-tcp.html
 
 
 ### Others useful links:
